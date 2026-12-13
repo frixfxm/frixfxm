@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="230" viewBox="0 0 840 230" role="img" aria-labelledby="banner-title banner-desc">
+  <title id="banner-title">NISHVO Web Studio — nishvo.com</title>
+  <desc id="banner-desc">Banner for NISHVO Web Studio in signature deep space charcoal, architectural grid, and copper-cream brand palette.</desc>
+
+  <defs>
+    <style>
+      .mono {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+      }
+      .sans {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.4; }
+      }
+      .live-dot {
+        animation: pulse 2s ease-in-out infinite;
+      }
+    </style>
+
+    <!-- Clip rounded card -->
+    <clipPath id="card-clip">
+      <rect width="840" height="230" rx="18" />
+    </clipPath>
+
+    <!-- Deep space background gradient -->
+    <linearGradient id="bg-base" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0c10" />
+      <stop offset="55%" stop-color="#090a0c" />
+      <stop offset="100%" stop-color="#111114" />
+    </linearGradient>
+
+    <!-- Signature warm copper nebula glow -->
+    <radialGradient id="copper-glow" cx="18%" cy="52%" r="48%">
+      <stop offset="0%" stop-color="#E27D3A" stop-opacity="0.22" />
+      <stop offset="45%" stop-color="#C36129" stop-opacity="0.07" />
+      <stop offset="100%" stop-color="#090a0c" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Subtle secondary right glow -->
+    <radialGradient id="right-glow" cx="88%" cy="48%" r="40%">
+      <stop offset="0%" stop-color="#FF9447" stop-opacity="0.14" />
+      <stop offset="55%" stop-color="#E0A471" stop-opacity="0.04" />
+      <stop offset="100%" stop-color="#090a0c" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Architectural 1px square grid -->
+    <pattern id="arch-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#FFFFFF" stroke-opacity="0.055" stroke-width="1" />
+    </pattern>
+
+    <!-- Radial mask for grid fade -->
+    <radialGradient id="grid-fade" cx="50%" cy="50%" r="58%">
+      <stop offset="25%" stop-color="#FFFFFF" stop-opacity="1" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </radialGradient>
+    <mask id="grid-mask">
+      <rect width="840" height="230" fill="url(#grid-fade)" />
+    </mask>
+
+    <!-- CTA button copper gradient -->
+    <linearGradient id="cta-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E27D3A" />
+      <stop offset="100%" stop-color="#C36129" />
+    </linearGradient>
+
+    <!-- Outer border gradient -->
+    <linearGradient id="border-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E27D3A" stop-opacity="0.45" />
+      <stop offset="35%" stop-color="#FFFFFF" stop-opacity="0.12" />
+      <stop offset="70%" stop-color="#FFFFFF" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#FF9447" stop-opacity="0.35" />
+    </linearGradient>
+
+    <!-- Green dot glow -->
+    <filter id="green-glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="2.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#card-clip)">
+    <!-- Base space canvas -->
+    <rect width="840" height="230" fill="url(#bg-base)" />
+
+    <!-- Nebula glows -->
+    <rect width="840" height="230" fill="url(#copper-glow)" />
+    <rect width="840" height="230" fill="url(#right-glow)" />
+
+    <!-- Architectural grid -->
+    <rect width="840" height="230" fill="url(#arch-grid)" mask="url(#grid-mask)" />
+
+    <!-- Subtle starfield specks -->
+    <g fill="#F6F3EC">
+      <circle cx="96" cy="34" r="1" opacity="0.45" />
+      <circle cx="242" cy="24" r="0.9" opacity="0.3" />
+      <circle cx="430" cy="42" r="1.2" opacity="0.4" />
+      <circle cx="540" cy="28" r="0.8" opacity="0.28" />
+      <circle cx="628" cy="64" r="1" opacity="0.35" />
+      <circle cx="776" cy="36" r="1.2" opacity="0.5" />
+      <circle cx="712" cy="196" r="1" opacity="0.35" />
+      <circle cx="496" cy="198" r="0.9" opacity="0.3" />
+      <circle cx="318" cy="204" r="1.1" opacity="0.25" />
+      <circle cx="58" cy="196" r="0.9" opacity="0.3" />
+    </g>
+
+    <!-- Subtle top highlight hairline -->
+    <line x1="120" y1="1" x2="720" y2="1" stroke="#FFBA7E" stroke-opacity="0.28" stroke-width="1" />
+
+    <!-- Live dark-glass status pill (matching hero-live-pill) -->
+    <g transform="translate(48 34)">
+      <rect width="194" height="28" rx="14" fill="#101116" fill-opacity="0.82" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1" />
+      <circle class="live-dot" cx="16" cy="14" r="3.6" fill="#22c55e" filter="url(#green-glow)" />
+      <text x="29" y="18" fill="#F4EEE6" fill-opacity="0.9" font-size="10.5" font-weight="600" letter-spacing="1.1" class="mono">FOUNDER • WEB STUDIO</text>
+    </g>
+
+    <!-- Exact NISHVO Vector Lockup (from nishvo-lockup.svg) -->
+    <g transform="translate(48 78) scale(0.455)">
+      <g id="monogram">
+        <g id="letter-v">
+          <path fill="#E27D3A" d="M60 119C76 124 92 116 101 101L132 36C138 24 146 19 156 21C171 23 181 35 176 50L134 137C127 153 116 161 101 161C84 161 73 151 66 137Z M29 15C34 7 41 2 50 2C62 2 71 11 77 25L98 88C86 69 70 48 56 33C48 24 40 18 29 15Z"/>
+          <path fill="#C36129" d="M166 24C175 29 181 38 176 50L134 137C127 153 116 161 101 161C85 161 74 152 68 141C76 149 85 152 99 151C112 150 120 143 126 131L168 44C171 36 170 29 166 24Z"/>
+          <path fill="none" stroke="#FFBA7E" stroke-width="4.25" stroke-linecap="round" d="M142 44C146 35 150 30 158 30M137 54L135 58"/>
+        </g>
+        <g id="letter-n">
+          <path fill="#F6F3EC" d="M23 161C11 161 2 152 2 140V48C2 31 12 20 27 20C40 20 49 28 58 38L98 101C95 111 86 117 76 116C62 115 55 105 44 91V140C44 152 36 161 23 161Z M105 87C97 68 90 44 90 23C90 11 99 2 111 2C123 2 132 12 132 24C132 33 126 46 120 58Z"/>
+          <path fill="#DBD5C9" d="M5 147C10 153 18 154 25 152C33 150 35 145 35 138V81C36 77 40 77 44 81L62 101C73 113 87 111 98 101C95 111 86 117 76 116C62 115 55 105 44 91V140C44 152 36 161 23 161C14 161 8 155 5 147Z M122 6C128 10 132 16 132 24C132 33 126 46 120 58L105 87L101 76L115 45C124 26 128 15 122 6Z"/>
+          <path fill="none" stroke="#DBD5C9" stroke-width="4.25" stroke-linecap="round" d="M12 50C12 39 18 30 28 29M12 61V66"/>
+        </g>
+      </g>
+      <g id="wordmark" transform="translate(219 39)" fill="#F6F3EC" fill-rule="evenodd">
+        <path d="M10 84C4 84 0 80 0 74V12C0 5 5 1 11 1C17 1 20 3 23 8L51 48V11C51 5 55 1 61 1C67 1 71 5 71 11V73C71 80 67 84 60 84C54 84 51 81 48 77L20 37V74C20 80 16 84 10 84Z"/>
+        <path d="M95 84C89 84 85 80 85 74V11C85 5 89 1 95 1C101 1 105 5 105 11V74C105 80 101 84 95 84Z"/>
+        <path d="M147 85C135 85 124 81 119 76C115 72 115 66 119 62C122 58 128 58 133 61C137 64 142 66 148 66C155 66 159 64 159 60C159 56 154 54 145 51C128 46 117 39 117 25C117 10 130 0 147 0C158 0 168 4 173 9C177 13 176 19 173 23C170 27 164 28 159 24C155 21 151 19 146 19C140 19 137 21 137 25C137 29 141 31 150 34C168 40 179 46 179 60C179 76 167 85 147 85Z"/>
+        <path d="M198 84C192 84 188 80 188 74V11C188 5 192 1 198 1C204 1 208 5 208 11V33H236V11C236 5 240 1 246 1C252 1 256 5 256 11V74C256 80 252 84 246 84C240 84 236 80 236 74V52H208V74C208 80 204 84 198 84Z"/>
+        <path d="M302 84C296 84 291 81 289 75L265 16C262 9 266 1 274 1C279 1 282 4 284 9L302 56L319 9C321 4 325 1 330 1C337 1 342 8 339 15L315 75C313 81 308 84 302 84Z"/>
+        <path d="M382 85C359 85 342 68 342 43C342 17 359 0 382 0C405 0 422 17 422 43C422 68 405 85 382 85Z M382 66C394 66 402 57 402 43C402 29 394 19 382 19C370 19 362 29 362 43C362 57 370 66 382 66Z"/>
+      </g>
+    </g>
+
+    <!-- Studio tagline -->
+    <text x="50" y="182" fill="#BCB7B0" font-size="14.5" font-weight="400" class="sans">
+      Designing &amp; engineering modern web apps, custom platforms &amp; scalable digital products.
+    </text>
+
+    <!-- Right-side CTA button -->
+    <g transform="translate(612 88)">
+      <!-- Subtle copper outer halo -->
+      <rect x="-2" y="-2" width="184" height="54" rx="14" fill="#E27D3A" fill-opacity="0.16" />
+      <!-- Button body -->
+      <rect width="180" height="50" rx="12" fill="url(#cta-bg)" />
+      <!-- Inner top sheen -->
+      <rect x="1" y="1" width="178" height="48" rx="11" fill="none" stroke="#FFBA7E" stroke-opacity="0.45" stroke-width="1" />
+      <text x="24" y="30" fill="#111113" font-size="15" font-weight="700" letter-spacing="0.3" class="sans">nishvo.com</text>
+      <!-- Arrow icon -->
+      <path d="M142 30 L152 20 M144 20 H152 V28" fill="none" stroke="#111113" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+
+    <!-- Subtle bottom-right micro-caption -->
+    <text x="792" y="160" text-anchor="end" fill="#A9A29A" font-size="10.5" letter-spacing="0.8" class="mono">VISIT STUDIO</text>
+
+    <!-- Subtle corner architectural ticks -->
+    <g stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="1">
+      <path d="M16 24 V16 H24" fill="none" />
+      <path d="M824 24 V16 H816" fill="none" />
+      <path d="M16 206 V214 H24" fill="none" />
+      <path d="M824 206 V214 H816" fill="none" />
+    </g>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="0.75" y="0.75" width="838.5" height="228.5" rx="17.5" fill="none" stroke="url(#border-grad)" stroke-width="1.5" />
+</svg>
