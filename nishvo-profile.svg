@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="244" viewBox="0 0 1100 244" role="img" aria-labelledby="title">
+  <title id="title">NISHVO</title>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1"><stop stop-color="#0c0d10"/><stop offset="1" stop-color="#221814"/></linearGradient>
+    <clipPath id="frame"><rect width="1100" height="244" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1100" height="244" fill="url(#background)"/>
+    <g transform="rotate(-20 905 128)" fill="none" stroke-width="1.5">
+      <ellipse cx="905" cy="128" rx="223" ry="70" stroke="#e0a471" stroke-opacity=".36"/>
+      <ellipse cx="905" cy="128" rx="176" ry="51" stroke="#e0a471" stroke-opacity=".22"/>
+      <ellipse cx="905" cy="128" rx="132" ry="34" stroke="#f6f3ec" stroke-opacity=".15"/>
+      <circle cx="761" cy="153" r="5" fill="#e0a471" stroke="none"/>
+    </g>
+    <g transform="translate(64 62) scale(.74)">
+      <path fill="#E27D3A" d="M60 119C76 124 92 116 101 101L132 36C138 24 146 19 156 21C171 23 181 35 176 50L134 137C127 153 116 161 101 161C84 161 73 151 66 137Z M29 15C34 7 41 2 50 2C62 2 71 11 77 25L98 88C86 69 70 48 56 33C48 24 40 18 29 15Z"/>
+      <path fill="#C36129" d="M166 24C175 29 181 38 176 50L134 137C127 153 116 161 101 161C85 161 74 152 68 141C76 149 85 152 99 151C112 150 120 143 126 131L168 44C171 36 170 29 166 24Z"/>
+      <path fill="none" stroke="#FFBA7E" stroke-width="4.25" stroke-linecap="round" d="M142 44C146 35 150 30 158 30M137 54L135 58"/>
+      <path fill="#F6F3EC" d="M23 161C11 161 2 152 2 140V48C2 31 12 20 27 20C40 20 49 28 58 38L98 101C95 111 86 117 76 116C62 115 55 105 44 91V140C44 152 36 161 23 161Z M105 87C97 68 90 44 90 23C90 11 99 2 111 2C123 2 132 12 132 24C132 33 126 46 120 58Z"/>
+      <path fill="#DBD5C9" d="M5 147C10 153 18 154 25 152C33 150 35 145 35 138V81C36 77 40 77 44 81L62 101C73 113 87 111 98 101C95 111 86 117 76 116C62 115 55 105 44 91V140C44 152 36 161 23 161C14 161 8 155 5 147Z M122 6C128 10 132 16 132 24C132 33 126 46 120 58L105 87L101 76L115 45C124 26 128 15 122 6Z"/>
+      <path fill="none" stroke="#DBD5C9" stroke-width="4.25" stroke-linecap="round" d="M12 50C12 39 18 30 28 29M12 61V66"/>
+      <g transform="translate(219 39)" fill="#F6F3EC" fill-rule="evenodd">
+        <path d="M10 84C4 84 0 80 0 74V12C0 5 5 1 11 1C17 1 20 3 23 8L51 48V11C51 5 55 1 61 1C67 1 71 5 71 11V73C71 80 67 84 60 84C54 84 51 81 48 77L20 37V74C20 80 16 84 10 84Z"/>
+        <path d="M95 84C89 84 85 80 85 74V11C85 5 89 1 95 1C101 1 105 5 105 11V74C105 80 101 84 95 84Z"/>
+        <path d="M147 85C135 85 124 81 119 76C115 72 115 66 119 62C122 58 128 58 133 61C137 64 142 66 148 66C155 66 159 64 159 60C159 56 154 54 145 51C128 46 117 39 117 25C117 10 130 0 147 0C158 0 168 4 173 9C177 13 176 19 173 23C170 27 164 28 159 24C155 21 151 19 146 19C140 19 137 21 137 25C137 29 141 31 150 34C168 40 179 46 179 60C179 76 167 85 147 85Z"/>
+        <path d="M198 84C192 84 188 80 188 74V11C188 5 192 1 198 1C204 1 208 5 208 11V33H236V11C236 5 240 1 246 1C252 1 256 5 256 11V74C256 80 252 84 246 84C240 84 236 80 236 74V52H208V74C208 80 204 84 198 84Z"/>
+        <path d="M302 84C296 84 291 81 289 75L265 16C262 9 266 1 274 1C279 1 282 4 284 9L302 56L319 9C321 4 325 1 330 1C337 1 342 8 339 15L315 75C313 81 308 84 302 84Z"/>
+        <path d="M382 85C359 85 342 68 342 43C342 17 359 0 382 0C405 0 422 17 422 43C422 68 405 85 382 85Z M382 66C394 66 402 57 402 43C402 29 394 19 382 19C370 19 362 29 362 43C362 57 370 66 382 66Z"/>
+      </g>
+    </g>
+  </g>
+  <rect x=".5" y=".5" width="1099" height="243" rx="19.5" fill="none" stroke="#d7a07a" stroke-opacity=".2"/>
+</svg>
